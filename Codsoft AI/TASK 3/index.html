@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Face Detection & Recognition AI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .main {
+            background: rgba(0, 0, 0, 0.65);
+            width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        .upload-area {
+            margin: 25px 0;
+            border: 2px dashed #aaa;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        input[type="file"] {
+            color: white;
+        }
+
+        .face-box {
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .face-box img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .face-rectangle {
+            position: absolute;
+            top: 25%;
+            left: 30%;
+            width: 40%;
+            height: 45%;
+            border: 3px solid #00ffcc;
+            border-radius: 6px;
+        }
+
+        .result {
+            margin-top: 20px;
+            background: white;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .models {
+            margin-top: 15px;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <h1>Face Detection & Recognition</h1>
+        <div class="subtitle">
+            Computer Vision & Deep Learning
+        </div>
+
+        <div class="upload-area">
+            <input type="file" accept="image/*">
+        </div>
+
+        <div class="face-box">
+            <img src="https://via.placeholder.com/400x250" alt="Face Image">
+            <div class="face-rectangle"></div>
+        </div>
+
+        <div class="result">
+            🧠 Detected Face: Person Identified as "Authorized User"
+        </div>
+
+        <div class="models">
+            Face Detection: Haar Cascade / CNN <br>
+            Face Recognition: Siamese Network / ArcFace
+        </div>
+    </div>
+
+</body>
+</html>

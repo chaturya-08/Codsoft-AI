@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Captioning AI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 15px;
+            width: 420px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .upload-box {
+            margin: 20px 0;
+            border: 2px dashed #ccc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input[type="file"] {
+            color: white;
+        }
+
+        .image-preview {
+            margin-top: 15px;
+        }
+
+        .image-preview img {
+            width: 100%;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .caption-box {
+            margin-top: 20px;
+            background: #ffffff;
+            color: #000;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 15px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Image Captioning AI</h1>
+        <p>Combining Computer Vision & NLP</p>
+
+        <div class="upload-box">
+            <input type="file" accept="image/*">
+            <div class="image-preview">
+                <img src="https://via.placeholder.com/350x200" alt="Preview">
+            </div>
+        </div>
+
+        <div class="caption-box">
+            🧠 AI Caption: A person standing outdoors enjoying the scenery.
+        </div>
+
+        <footer>
+            VGG / ResNet + RNN / Transformer (Backend Simulation)
+        </footer>
+    </div>
+
+</body>
+</html>
